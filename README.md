@@ -21,7 +21,7 @@ A fun HTML5 Canvas game where you fend off cartoon monsters with a gun!
 
 ## Play the Game
 
-Click on `monster-shooter-standalone.html` to play the game directly in your browser!
+Click on `code then download zip` to play the game directly in your browser!
 
 ## Controls
 
@@ -31,3 +31,4 @@ Click on `monster-shooter-standalone.html` to play the game directly in your bro
 - **Spacebar**: Alternative shoot button
 
 Enjoy the game! 🎮
+
